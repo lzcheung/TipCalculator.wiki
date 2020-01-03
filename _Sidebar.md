@@ -1,5 +1,5 @@
 <details>
   <summary>Click to expand!</summary>
-  * Test
-  * Link to test
+* Test
+* Link to test
 </details>
